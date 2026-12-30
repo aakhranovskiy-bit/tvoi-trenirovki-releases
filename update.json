@@ -1,7 +1,7 @@
 {
   "applicationId": "ru.tvoyatrenirovki.app",
-  "versionCode": 21,
-  "versionName": "1.0.19",
-  "url": "https://github.com/aakhranovskiy-bit/tvoi-trenirovki-releases/releases/download/v1.0.19/TT-QML-1.0.19-ARM64.apk",
-  "sha256": "806ab54708492ef69c843f5b40bcce145ab9faf3f0239f975ca41de5bda929bb"
+  "versionCode": 22,
+  "versionName": "1.0.20",
+  "url": "https://github.com/aakhranovskiy-bit/tvoi-trenirovki-releases/releases/download/v1.0.20/TT-QML-1.0.20-ARM64.apk",
+  "sha256": "24e5e41eadbf9c9a9865ff81b9e1effd91419cfcaa6bdb3a8dbdd291990ffa45"
 }
